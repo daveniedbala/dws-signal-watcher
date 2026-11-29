@@ -1,12 +1,12 @@
 {
  "ran": {
-  "vortex": "2026-11-29T00:09:58.848985+00:00",
-  "nws": "2026-11-29T00:09:58.988703+00:00",
-  "aonao": "2026-11-29T00:10:02.195418+00:00",
-  "cpc": "2026-11-29T00:10:03.141288+00:00",
-  "erie": "2026-11-28T18:53:25.359568+00:00",
-  "gefs10": "2026-11-29T00:10:03.335437+00:00",
-  "lakesky": "2026-11-29T00:10:04.978395+00:00"
+  "vortex": "2026-11-29T07:16:48.465236+00:00",
+  "nws": "2026-11-29T07:16:48.610248+00:00",
+  "aonao": "2026-11-29T07:16:49.328514+00:00",
+  "cpc": "2026-11-29T07:16:49.818828+00:00",
+  "erie": "2026-11-29T07:16:50.035148+00:00",
+  "gefs10": "2026-11-29T07:17:10.973986+00:00",
+  "lakesky": "2026-11-29T07:17:11.997611+00:00"
  },
  "nws_seen": [],
  "ao_status": "calm",
@@ -22,11 +22,6 @@
   "prob": 70
  },
  "vortex_hist": [
-  {
-   "run": "20261030",
-   "pct": 94,
-   "pct16": 94
-  },
   {
    "run": "20261031",
    "pct": 90,
@@ -171,6 +166,11 @@
    "run": "20261128",
    "pct": 0,
    "pct16": 0
+  },
+  {
+   "run": "20261129",
+   "pct": 0,
+   "pct16": 0
   }
  ],
  "vortex_steps_sent": {
@@ -182,7 +182,7 @@
   ]
  },
  "vortex": {
-  "run": "20261128",
+  "run": "20261129",
   "card": {
    "id": "vortex",
    "icon": "\ud83c\udf2a\ufe0f",
@@ -190,7 +190,7 @@
    "value": "0%",
    "status": "calm",
    "detail": "In 0 of 31 runs of the American weather model, the spinning winds over the Arctic stop and reverse within 16 days. That can send Arctic air south 1 to 3 weeks later. Yesterday: 0%.",
-   "run": "GEFS Nov 28 00z",
+   "run": "GEFS Nov 29 00z",
    "series": {
     "days": [
      1,
@@ -211,26 +211,26 @@
      16
     ],
     "mean": [
-     26.7,
-     31.4,
-     32.4,
-     31.1,
-     30.7,
-     29.3,
-     29.1,
-     27.8,
-     31.0,
-     35.4,
-     38.4,
+     29.9,
+     31.9,
+     30.1,
+     31.3,
+     30.1,
+     29.8,
+     29.2,
+     34.1,
      38.2,
-     38.8,
-     40.6,
-     42.6,
-     44.3
+     38.2,
+     37.1,
+     38.0,
+     39.6,
+     40.7,
+     41.4,
+     42.4
     ]
    },
    "url": "https://www.severe-weather.eu/polar-vortex-forecast/",
-   "checked": "2026-11-29T00:09+00:00"
+   "checked": "2026-11-29T07:16+00:00"
   },
   "reach": 16
  },
@@ -252,18 +252,18 @@
   "fallsice": []
  },
  "gefs10": {
-  "run": "2026112812",
+  "run": "2026112900",
   "cards": [
    {
     "id": "noreaster",
     "icon": "\ud83c\udf00",
     "title": "Nor'easter in the next 10 days?",
-    "value": "94%",
+    "value": "74%",
     "status": "alert",
-    "detail": "29 of 31 model runs show a strong storm off the Northeast coast around Dec 1. Strongest run: 979 mb (lower = stronger).",
-    "run": "GEFS Nov 28 12z",
+    "detail": "23 of 31 model runs show a strong storm off the Northeast coast around Dec 1. Strongest run: 982 mb (lower = stronger).",
+    "run": "GEFS Nov 29 00z",
     "url": "https://www.wpc.ncep.noaa.gov/",
-    "checked": "2026-11-29T00:10+00:00"
+    "checked": "2026-11-29T07:17+00:00"
    },
    {
     "id": "freeze",
@@ -271,21 +271,21 @@
     "title": "First freeze in Buffalo",
     "value": "Done",
     "status": "calm",
-    "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 24\u00b0F.",
-    "run": "GEFS Nov 28 12z",
+    "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 18\u00b0F.",
+    "run": "GEFS Nov 29 00z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-11-29T00:10+00:00"
+    "checked": "2026-11-29T07:17+00:00"
    },
    {
     "id": "arctic",
     "icon": "\ud83e\udd76",
     "title": "Arctic air over Buffalo?",
-    "value": "16%",
+    "value": "0%",
     "status": "calm",
-    "detail": "5 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up around Dec 6. Coldest run: 6\u00b0F up there.",
-    "run": "GEFS Nov 28 12z",
+    "detail": "0 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up in the next 10 days. Coldest run: 14\u00b0F up there.",
+    "run": "GEFS Nov 29 00z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-11-29T00:10+00:00"
+    "checked": "2026-11-29T07:17+00:00"
    },
    {
     "id": "lakeeffect",
@@ -294,31 +294,31 @@
     "value": "100%",
     "status": "alert",
     "detail": "31 of 31 model runs get cold enough over Lake Erie (54\u00b0F water) for lake-effect snow around Dec 1. 100% show lake-effect rain showers.",
-    "run": "GEFS Nov 28 12z",
+    "run": "GEFS Nov 29 00z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-11-29T00:10+00:00"
+    "checked": "2026-11-29T07:17+00:00"
    },
    {
     "id": "seichewind",
     "icon": "\ud83d\udec1",
     "title": "Seiche / big-wave wind coming?",
-    "value": "3%",
+    "value": "0%",
     "status": "calm",
-    "detail": "1 of 31 model runs blow SW winds of 35+ mph down Lake Erie around Dec 8. Strongest run: 43 mph.",
-    "run": "GEFS Nov 28 12z",
+    "detail": "0 of 31 model runs blow SW winds of 35+ mph down Lake Erie in the next 10 days. Strongest run: 36 mph.",
+    "run": "GEFS Nov 29 00z",
     "url": "https://tidesandcurrents.noaa.gov/waterlevels.html?id=9063020",
-    "checked": "2026-11-29T00:10+00:00"
+    "checked": "2026-11-29T07:17+00:00"
    },
    {
     "id": "seasmoke",
     "icon": "\ud83c\udf2b\ufe0f",
     "title": "Sea smoke (lake steam) mornings",
-    "value": "0%",
+    "value": "3%",
     "status": "calm",
-    "detail": "Needs Buffalo at 24\u00b0F or colder over 54\u00b0F water. 0 of 31 model runs get there in the next 10 days.",
-    "run": "GEFS Nov 28 12z",
+    "detail": "Needs Buffalo at 24\u00b0F or colder over 54\u00b0F water. 1 of 31 model runs get there around Dec 8.",
+    "run": "GEFS Nov 29 00z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-11-29T00:10+00:00"
+    "checked": "2026-11-29T07:17+00:00"
    },
    {
     "id": "fallsice",
@@ -327,9 +327,9 @@
     "value": "0%",
     "status": "calm",
     "detail": "0 of 31 model runs bring 3 straight nights at 10\u00b0F or colder in the next 10 days.",
-    "run": "GEFS Nov 28 12z",
+    "run": "GEFS Nov 29 00z",
     "url": "https://www.niagarafallsstatepark.com/",
-    "checked": "2026-11-29T00:10+00:00"
+    "checked": "2026-11-29T07:17+00:00"
    }
   ]
  },
