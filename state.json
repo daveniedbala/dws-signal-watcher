@@ -1,28 +1,28 @@
 {
  "ran": {
-  "vortex": "2026-12-05T18:36:25.545025+00:00",
-  "nws": "2026-12-05T18:36:25.683821+00:00",
-  "aonao": "2026-12-05T18:36:26.396439+00:00",
-  "cpc": "2026-12-05T18:36:26.850742+00:00",
+  "vortex": "2026-12-06T00:33:44.374507+00:00",
+  "nws": "2026-12-06T00:33:44.504759+00:00",
+  "aonao": "2026-12-06T00:33:47.631378+00:00",
+  "cpc": "2026-12-06T00:33:48.472007+00:00",
   "erie": "2026-12-05T18:36:26.999307+00:00",
-  "gefs10": "2026-12-05T18:36:48.670016+00:00",
-  "lakesky": "2026-12-05T18:36:49.972242+00:00"
+  "gefs10": "2026-12-06T00:33:48.669391+00:00",
+  "lakesky": "2026-12-06T00:33:50.165900+00:00"
  },
  "nws_seen": [
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2",
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2"
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2"
  ],
  "ao_status": "watch",
  "nao_status": "calm",
  "cpc610": {
-  "issued": 1796342400000,
+  "issued": 1796428800000,
   "cat": "Above",
   "prob": 70
  },
  "cpc814": {
-  "issued": 1796342400000,
+  "issued": 1796428800000,
   "cat": "Above",
-  "prob": 70
+  "prob": 60
  },
  "vortex_hist": [
   {
@@ -233,7 +233,7 @@
     ]
    },
    "url": "https://www.severe-weather.eu/polar-vortex-forecast/",
-   "checked": "2026-12-05T18:36+00:00"
+   "checked": "2026-12-06T00:33+00:00"
   },
   "reach": 16
  },
@@ -266,7 +266,7 @@
     "detail": "27 of 31 model runs show a strong storm off the Northeast coast around Dec 11. Strongest run: 961 mb (lower = stronger).",
     "run": "GEFS Dec 5 12z",
     "url": "https://www.wpc.ncep.noaa.gov/",
-    "checked": "2026-12-05T18:36+00:00"
+    "checked": "2026-12-06T00:33+00:00"
    },
    {
     "id": "freeze",
@@ -277,7 +277,7 @@
     "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 25\u00b0F.",
     "run": "GEFS Dec 5 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-05T18:36+00:00"
+    "checked": "2026-12-06T00:33+00:00"
    },
    {
     "id": "arctic",
@@ -288,7 +288,7 @@
     "detail": "4 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up around Dec 14. Coldest run: 13\u00b0F up there.",
     "run": "GEFS Dec 5 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-05T18:36+00:00"
+    "checked": "2026-12-06T00:33+00:00"
    },
    {
     "id": "lakeeffect",
@@ -299,7 +299,7 @@
     "detail": "31 of 31 model runs get cold enough over Lake Erie (50\u00b0F water) for lake-effect snow around Dec 8. 100% show lake-effect rain showers.",
     "run": "GEFS Dec 5 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-05T18:36+00:00"
+    "checked": "2026-12-06T00:33+00:00"
    },
    {
     "id": "seichewind",
@@ -310,7 +310,7 @@
     "detail": "3 of 31 model runs blow SW winds of 35+ mph down Lake Erie around Dec 10. Strongest run: 38 mph.",
     "run": "GEFS Dec 5 12z",
     "url": "https://tidesandcurrents.noaa.gov/waterlevels.html?id=9063020",
-    "checked": "2026-12-05T18:36+00:00"
+    "checked": "2026-12-06T00:33+00:00"
    },
    {
     "id": "seasmoke",
@@ -321,7 +321,7 @@
     "detail": "Needs Buffalo at 20\u00b0F or colder over 50\u00b0F water. 0 of 31 model runs get there in the next 10 days.",
     "run": "GEFS Dec 5 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-05T18:36+00:00"
+    "checked": "2026-12-06T00:33+00:00"
    },
    {
     "id": "fallsice",
@@ -332,7 +332,7 @@
     "detail": "0 of 31 model runs bring 3 straight nights at 10\u00b0F or colder in the next 10 days.",
     "run": "GEFS Dec 5 12z",
     "url": "https://www.niagarafallsstatepark.com/",
-    "checked": "2026-12-05T18:36+00:00"
+    "checked": "2026-12-06T00:33+00:00"
    }
   ]
  },
