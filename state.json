@@ -1,32 +1,32 @@
 {
  "ran": {
-  "vortex": "2026-12-08T15:58:08.112440+00:00",
-  "nws": "2026-12-08T15:58:08.417232+00:00",
-  "aonao": "2026-12-08T15:58:08.945255+00:00",
-  "cpc": "2026-12-08T15:58:09.292210+00:00",
-  "erie": "2026-12-08T15:58:09.491748+00:00",
+  "vortex": "2026-12-09T01:40:51.169888+00:00",
+  "nws": "2026-12-09T01:40:51.252275+00:00",
+  "aonao": "2026-12-09T01:40:56.818848+00:00",
+  "cpc": "2026-12-09T01:40:57.708445+00:00",
+  "erie": "2026-12-09T01:40:58.083445+00:00",
   "gefs10": "2026-12-08T15:58:25.589078+00:00",
-  "lakesky": "2026-12-08T15:58:26.374941+00:00"
+  "lakesky": "2026-12-09T01:42:43.431302+00:00"
  },
  "nws_seen": [
-  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1",
-  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.001.1",
+  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1",
   "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
   "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.002.1",
   "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.002.1",
-  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1",
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2"
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2",
+  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1",
+  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.001.1"
  ],
  "ao_status": "calm",
  "nao_status": "calm",
  "cpc610": {
-  "issued": 1796601600000,
+  "issued": 1796688000000,
   "cat": "Above",
-  "prob": 70
+  "prob": 60
  },
  "cpc814": {
-  "issued": 1796601600000,
+  "issued": 1796688000000,
   "cat": "Above",
   "prob": 60
  },
@@ -198,7 +198,7 @@
    "title": "Will the polar vortex break down?",
    "value": "0%",
    "status": "calm",
-   "detail": "In 0 of 31 runs of the American weather model, the spinning winds over the Arctic stop and reverse within 16 days. That can send Arctic air south 1 to 3 weeks later. Yesterday: 0%.",
+   "detail": "In 0 of 31 runs of the American weather model, the spinning winds over the Arctic stop and reverse within 22 days. That can send Arctic air south 1 to 3 weeks later. Yesterday: 0%.",
    "run": "GEFS Dec 8 00z",
    "series": {
     "days": [
@@ -217,7 +217,10 @@
      13,
      14,
      15,
-     16
+     16,
+     18,
+     20,
+     22
     ],
     "mean": [
      36.2,
@@ -235,13 +238,16 @@
      47.1,
      46.6,
      46.9,
-     46.4
+     46.4,
+     43.2,
+     38.9,
+     36.8
     ]
    },
    "url": "https://www.severe-weather.eu/polar-vortex-forecast/",
-   "checked": "2026-12-08T15:58+00:00"
+   "checked": "2026-12-09T01:40+00:00"
   },
-  "reach": 16
+  "reach": 22
  },
  "erie_alert_week": "2026-49",
  "erie_c": 9.84,
