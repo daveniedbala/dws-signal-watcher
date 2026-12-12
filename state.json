@@ -1,22 +1,22 @@
 {
  "ran": {
   "vortex": "2026-12-12T03:21:25.806764+00:00",
-  "nws": "2026-12-12T03:21:26.700598+00:00",
-  "aonao": "2026-12-12T03:21:29.378090+00:00",
-  "cpc": "2026-12-12T03:21:29.745659+00:00",
-  "erie": "2026-12-12T03:21:29.958967+00:00",
-  "gefs10": "2026-12-12T03:21:51.023950+00:00",
-  "lakesky": "2026-12-12T03:21:52.081654+00:00"
+  "nws": "2026-12-12T18:40:30.003111+00:00",
+  "aonao": "2026-12-12T18:40:35.567942+00:00",
+  "cpc": "2026-12-12T18:40:36.452766+00:00",
+  "erie": "2026-12-12T18:40:36.862548+00:00",
+  "gefs10": "2026-12-12T18:42:35.567562+00:00",
+  "lakesky": "2026-12-12T18:42:37.731287+00:00"
  },
  "nws_seen": [
-  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.002.1",
-  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.002.1",
   "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.001.1",
-  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2",
   "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1",
-  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1",
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2"
+  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.002.1",
+  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
+  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.002.1",
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2",
+  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1"
  ],
  "ao_status": "watch",
  "nao_status": "calm",
@@ -262,7 +262,7 @@
   "reach": 34
  },
  "erie_alert_week": "2026-49",
- "erie_c": 9.34,
+ "erie_c": 9.27,
  "steps_sent": {
   "noreaster": [
    30,
@@ -282,18 +282,18 @@
   "fallsice": []
  },
  "gefs10": {
-  "run": "2026121112",
+  "run": "2026121212",
   "cards": [
    {
     "id": "noreaster",
     "icon": "\ud83c\udf00",
     "title": "Nor'easter in the next 10 days?",
-    "value": "87%",
+    "value": "48%",
     "status": "alert",
-    "detail": "27 of 31 model runs show a strong storm off the Northeast coast around Dec 16. Strongest run: 972 mb (lower = stronger).",
-    "run": "GEFS Dec 11 12z",
+    "detail": "15 of 31 model runs show a strong storm off the Northeast coast around Dec 19. Strongest run: 975 mb (lower = stronger).",
+    "run": "GEFS Dec 12 12z",
     "url": "https://www.wpc.ncep.noaa.gov/",
-    "checked": "2026-12-12T03:21+00:00"
+    "checked": "2026-12-12T18:42+00:00"
    },
    {
     "id": "freeze",
@@ -301,21 +301,21 @@
     "title": "First freeze in Buffalo",
     "value": "Done",
     "status": "calm",
-    "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 15\u00b0F.",
-    "run": "GEFS Dec 11 12z",
+    "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 21\u00b0F.",
+    "run": "GEFS Dec 12 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-12T03:21+00:00"
+    "checked": "2026-12-12T18:42+00:00"
    },
    {
     "id": "arctic",
     "icon": "\ud83e\udd76",
     "title": "Arctic air over Buffalo?",
-    "value": "94%",
+    "value": "68%",
     "status": "alert",
-    "detail": "29 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up around Dec 17. Coldest run: 6\u00b0F up there.",
-    "run": "GEFS Dec 11 12z",
+    "detail": "21 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up around Dec 17. Coldest run: 4\u00b0F up there.",
+    "run": "GEFS Dec 12 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-12T03:21+00:00"
+    "checked": "2026-12-12T18:42+00:00"
    },
    {
     "id": "lakeeffect",
@@ -323,32 +323,32 @@
     "title": "Lake-effect snow setup?",
     "value": "100%",
     "status": "alert",
-    "detail": "31 of 31 model runs get cold enough over Lake Erie (49\u00b0F water) for lake-effect snow around Dec 12. 100% show lake-effect rain showers.",
-    "run": "GEFS Dec 11 12z",
+    "detail": "31 of 31 model runs get cold enough over Lake Erie (49\u00b0F water) for lake-effect snow around Dec 16. 100% show lake-effect rain showers.",
+    "run": "GEFS Dec 12 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-12T03:21+00:00"
+    "checked": "2026-12-12T18:42+00:00"
    },
    {
     "id": "seichewind",
     "icon": "\ud83d\udec1",
     "title": "Seiche / big-wave wind coming?",
-    "value": "6%",
+    "value": "0%",
     "status": "calm",
-    "detail": "2 of 31 model runs blow SW winds of 35+ mph down Lake Erie around Dec 16. Strongest run: 43 mph.",
-    "run": "GEFS Dec 11 12z",
+    "detail": "0 of 31 model runs blow SW winds of 35+ mph down Lake Erie in the next 10 days. Strongest run: 44 mph.",
+    "run": "GEFS Dec 12 12z",
     "url": "https://tidesandcurrents.noaa.gov/waterlevels.html?id=9063020",
-    "checked": "2026-12-12T03:21+00:00"
+    "checked": "2026-12-12T18:42+00:00"
    },
    {
     "id": "seasmoke",
     "icon": "\ud83c\udf2b\ufe0f",
     "title": "Sea smoke (lake steam) mornings",
-    "value": "3%",
+    "value": "0%",
     "status": "calm",
-    "detail": "Needs Buffalo at 19\u00b0F or colder over 49\u00b0F water. 1 of 31 model runs get there around Dec 18.",
-    "run": "GEFS Dec 11 12z",
+    "detail": "Needs Buffalo at 19\u00b0F or colder over 49\u00b0F water. 0 of 31 model runs get there in the next 10 days.",
+    "run": "GEFS Dec 12 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-12T03:21+00:00"
+    "checked": "2026-12-12T18:42+00:00"
    },
    {
     "id": "fallsice",
@@ -357,9 +357,9 @@
     "value": "0%",
     "status": "calm",
     "detail": "0 of 31 model runs bring 3 straight nights at 10\u00b0F or colder in the next 10 days.",
-    "run": "GEFS Dec 11 12z",
+    "run": "GEFS Dec 12 12z",
     "url": "https://www.niagarafallsstatepark.com/",
-    "checked": "2026-12-12T03:21+00:00"
+    "checked": "2026-12-12T18:42+00:00"
    }
   ]
  },
