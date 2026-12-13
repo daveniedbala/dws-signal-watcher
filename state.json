@@ -1,32 +1,32 @@
 {
  "ran": {
-  "vortex": "2026-12-13T07:43:55.712395+00:00",
-  "nws": "2026-12-13T07:43:55.787570+00:00",
-  "aonao": "2026-12-13T07:43:58.096972+00:00",
-  "cpc": "2026-12-13T07:43:58.316145+00:00",
-  "erie": "2026-12-13T07:43:58.701594+00:00",
-  "gefs10": "2026-12-13T07:44:10.173246+00:00",
-  "lakesky": "2026-12-13T07:44:10.507134+00:00"
+  "vortex": "2026-12-13T23:10:02.419610+00:00",
+  "nws": "2026-12-13T23:10:02.558042+00:00",
+  "aonao": "2026-12-13T23:10:06.836882+00:00",
+  "cpc": "2026-12-13T23:10:07.519925+00:00",
+  "erie": "2026-12-13T23:10:07.834354+00:00",
+  "gefs10": "2026-12-13T23:11:20.693793+00:00",
+  "lakesky": "2026-12-13T23:11:22.287670+00:00"
  },
  "nws_seen": [
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2",
   "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.002.1",
-  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
-  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1",
   "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1",
-  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.002.1",
+  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1",
+  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
   "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
   "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.001.1",
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2"
+  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.002.1"
  ],
  "ao_status": "watch",
  "nao_status": "calm",
  "cpc610": {
-  "issued": 1797033600000,
+  "issued": 1797120000000,
   "cat": "Above",
-  "prob": 50
+  "prob": 40
  },
  "cpc814": {
-  "issued": 1797033600000,
+  "issued": 1797120000000,
   "cat": "Above",
   "prob": 60
  },
@@ -239,12 +239,12 @@
     ]
    },
    "url": "https://www.severe-weather.eu/polar-vortex-forecast/",
-   "checked": "2026-12-13T07:43+00:00"
+   "checked": "2026-12-13T23:10+00:00"
   },
   "reach": 16
  },
  "erie_alert_week": "2026-49",
- "erie_c": 9.27,
+ "erie_c": 9.1,
  "steps_sent": {
   "noreaster": [
    30,
@@ -264,18 +264,18 @@
   "fallsice": []
  },
  "gefs10": {
-  "run": "2026121300",
+  "run": "2026121312",
   "cards": [
    {
     "id": "noreaster",
     "icon": "\ud83c\udf00",
     "title": "Nor'easter in the next 10 days?",
-    "value": "55%",
+    "value": "35%",
     "status": "alert",
-    "detail": "17 of 31 model runs show a strong storm off the Northeast coast around Dec 21. Strongest run: 967 mb (lower = stronger).",
-    "run": "GEFS Dec 13 00z",
+    "detail": "11 of 31 model runs show a strong storm off the Northeast coast around Dec 17. Strongest run: 966 mb (lower = stronger).",
+    "run": "GEFS Dec 13 12z",
     "url": "https://www.wpc.ncep.noaa.gov/",
-    "checked": "2026-12-13T07:44+00:00"
+    "checked": "2026-12-13T23:11+00:00"
    },
    {
     "id": "freeze",
@@ -283,21 +283,21 @@
     "title": "First freeze in Buffalo",
     "value": "Done",
     "status": "calm",
-    "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 21\u00b0F.",
-    "run": "GEFS Dec 13 00z",
+    "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 25\u00b0F.",
+    "run": "GEFS Dec 13 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-13T07:44+00:00"
+    "checked": "2026-12-13T23:11+00:00"
    },
    {
     "id": "arctic",
     "icon": "\ud83e\udd76",
     "title": "Arctic air over Buffalo?",
-    "value": "58%",
+    "value": "61%",
     "status": "alert",
-    "detail": "18 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up around Dec 17. Coldest run: 10\u00b0F up there.",
-    "run": "GEFS Dec 13 00z",
+    "detail": "19 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up around Dec 17. Coldest run: 10\u00b0F up there.",
+    "run": "GEFS Dec 13 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-13T07:44+00:00"
+    "checked": "2026-12-13T23:11+00:00"
    },
    {
     "id": "lakeeffect",
@@ -305,21 +305,21 @@
     "title": "Lake-effect snow setup?",
     "value": "100%",
     "status": "alert",
-    "detail": "31 of 31 model runs get cold enough over Lake Erie (49\u00b0F water) for lake-effect snow around Dec 16. 100% show lake-effect rain showers.",
-    "run": "GEFS Dec 13 00z",
+    "detail": "31 of 31 model runs get cold enough over Lake Erie (48\u00b0F water) for lake-effect snow around Dec 16. 100% show lake-effect rain showers.",
+    "run": "GEFS Dec 13 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-13T07:44+00:00"
+    "checked": "2026-12-13T23:11+00:00"
    },
    {
     "id": "seichewind",
     "icon": "\ud83d\udec1",
     "title": "Seiche / big-wave wind coming?",
-    "value": "6%",
+    "value": "3%",
     "status": "calm",
-    "detail": "2 of 31 model runs blow SW winds of 35+ mph down Lake Erie around Dec 23. Strongest run: 42 mph.",
-    "run": "GEFS Dec 13 00z",
+    "detail": "1 of 31 model runs blow SW winds of 35+ mph down Lake Erie around Dec 23. Strongest run: 44 mph.",
+    "run": "GEFS Dec 13 12z",
     "url": "https://tidesandcurrents.noaa.gov/waterlevels.html?id=9063020",
-    "checked": "2026-12-13T07:44+00:00"
+    "checked": "2026-12-13T23:11+00:00"
    },
    {
     "id": "seasmoke",
@@ -327,10 +327,10 @@
     "title": "Sea smoke (lake steam) mornings",
     "value": "0%",
     "status": "calm",
-    "detail": "Needs Buffalo at 19\u00b0F or colder over 49\u00b0F water. 0 of 31 model runs get there in the next 10 days.",
-    "run": "GEFS Dec 13 00z",
+    "detail": "Needs Buffalo at 18\u00b0F or colder over 48\u00b0F water. 0 of 31 model runs get there in the next 10 days.",
+    "run": "GEFS Dec 13 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-13T07:44+00:00"
+    "checked": "2026-12-13T23:11+00:00"
    },
    {
     "id": "fallsice",
@@ -339,9 +339,9 @@
     "value": "0%",
     "status": "calm",
     "detail": "0 of 31 model runs bring 3 straight nights at 10\u00b0F or colder in the next 10 days.",
-    "run": "GEFS Dec 13 00z",
+    "run": "GEFS Dec 13 12z",
     "url": "https://www.niagarafallsstatepark.com/",
-    "checked": "2026-12-13T07:44+00:00"
+    "checked": "2026-12-13T23:11+00:00"
    }
   ]
  },
