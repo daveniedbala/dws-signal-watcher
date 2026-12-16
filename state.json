@@ -1,24 +1,24 @@
 {
  "ran": {
-  "vortex": "2026-12-16T03:25:01.697906+00:00",
-  "nws": "2026-12-16T03:25:02.489637+00:00",
-  "aonao": "2026-12-16T03:25:06.917033+00:00",
-  "cpc": "2026-12-16T03:25:07.547900+00:00",
-  "erie": "2026-12-16T03:25:07.817834+00:00",
+  "vortex": "2026-12-16T14:41:10.992846+00:00",
+  "nws": "2026-12-16T14:41:13.428339+00:00",
+  "aonao": "2026-12-16T14:41:18.070239+00:00",
+  "cpc": "2026-12-16T14:41:18.921076+00:00",
+  "erie": "2026-12-16T14:41:19.233169+00:00",
   "gefs10": "2026-12-16T03:26:16.097628+00:00",
-  "lakesky": "2026-12-16T03:26:17.634605+00:00"
+  "lakesky": "2026-12-16T14:41:45.861292+00:00"
  },
  "nws_seen": [
   "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.002.1",
-  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1",
-  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1",
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
   "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
   "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.002.1",
   "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.001.1",
+  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1",
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
+  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1",
   "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2"
  ],
- "ao_status": "watch",
+ "ao_status": "calm",
  "nao_status": "calm",
  "cpc610": {
   "issued": 1797292800000,
@@ -31,11 +31,6 @@
   "prob": 50
  },
  "vortex_hist": [
-  {
-   "run": "20261115",
-   "pct": 0,
-   "pct16": 0
-  },
   {
    "run": "20261116",
    "pct": 0,
@@ -180,6 +175,11 @@
    "run": "20261215",
    "pct": 19,
    "pct16": 0
+  },
+  {
+   "run": "20261216",
+   "pct": 0,
+   "pct16": 0
   }
  ],
  "vortex_steps_sent": {
@@ -191,15 +191,15 @@
   ]
  },
  "vortex": {
-  "run": "20261215",
+  "run": "20261216",
   "card": {
    "id": "vortex",
    "icon": "\ud83c\udf2a\ufe0f",
    "title": "Will the polar vortex break down?",
-   "value": "19%",
-   "status": "watch",
-   "detail": "In 6 of 31 runs of the American weather model, the spinning winds over the Arctic stop and reverse within 32 days, as early as Jan 14. That can send Arctic air south 1 to 3 weeks later. Yesterday: 0%.",
-   "run": "GEFS Dec 15 00z",
+   "value": "0%",
+   "status": "calm",
+   "detail": "In 0 of 31 runs of the American weather model, the spinning winds over the Arctic stop and reverse within 16 days. That can send Arctic air south 1 to 3 weeks later. Yesterday: 19%.",
+   "run": "GEFS Dec 16 00z",
    "series": {
     "days": [
      1,
@@ -217,50 +217,34 @@
      13,
      14,
      15,
-     16,
-     18,
-     20,
-     22,
-     24,
-     26,
-     28,
-     30,
-     32
+     16
     ],
     "mean": [
-     44.4,
-     48.9,
-     51.3,
-     49.4,
-     46.0,
-     44.1,
-     43.9,
+     48.7,
+     51.1,
+     50.4,
+     47.1,
      45.0,
-     46.6,
-     40.6,
-     39.2,
+     44.6,
+     45.4,
+     46.2,
+     41.6,
+     40.1,
+     38.9,
      37.7,
-     36.0,
-     35.0,
-     33.5,
-     33.0,
-     32.9,
-     30.8,
-     27.8,
-     27.5,
-     26.4,
-     23.0,
-     20.1,
-     16.3
+     37.2,
+     36.8,
+     36.3,
+     36.5
     ]
    },
    "url": "https://www.severe-weather.eu/polar-vortex-forecast/",
-   "checked": "2026-12-16T03:25+00:00"
+   "checked": "2026-12-16T14:41+00:00"
   },
-  "reach": 32
+  "reach": 16
  },
  "erie_alert_week": "2026-50",
- "erie_c": 9.1,
+ "erie_c": 9.14,
  "steps_sent": {
   "noreaster": [
    30,
