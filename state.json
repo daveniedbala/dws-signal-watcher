@@ -1,22 +1,22 @@
 {
  "ran": {
-  "vortex": "2026-12-17T15:29:33.094308+00:00",
-  "nws": "2026-12-17T15:29:33.577299+00:00",
-  "aonao": "2026-12-17T15:29:36.072351+00:00",
-  "cpc": "2026-12-17T15:29:36.416773+00:00",
+  "vortex": "2026-12-17T19:53:29.851054+00:00",
+  "nws": "2026-12-17T19:53:30.113592+00:00",
+  "aonao": "2026-12-17T19:53:32.583450+00:00",
+  "cpc": "2026-12-17T19:53:32.955358+00:00",
   "erie": "2026-12-17T15:31:49.630697+00:00",
-  "gefs10": "2026-12-17T15:31:49.702559+00:00",
-  "lakesky": "2026-12-17T15:31:50.607019+00:00"
+  "gefs10": "2026-12-17T19:53:54.803334+00:00",
+  "lakesky": "2026-12-17T19:53:55.799495+00:00"
  },
  "nws_seen": [
+  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
   "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.002.1",
   "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.002.1",
-  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1",
   "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.001.1",
   "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1",
   "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2",
-  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2"
+  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1"
  ],
  "ao_status": "watch",
  "nao_status": "calm",
@@ -239,18 +239,14 @@
     ]
    },
    "url": "https://www.severe-weather.eu/polar-vortex-forecast/",
-   "checked": "2026-12-17T15:29+00:00"
+   "checked": "2026-12-17T19:53+00:00"
   },
   "reach": 16
  },
  "erie_alert_week": "2026-50",
  "erie_c": 8.69,
  "steps_sent": {
-  "noreaster": [
-   30,
-   50,
-   70
-  ],
+  "noreaster": [],
   "arctic": [
    50,
    80
@@ -260,24 +256,25 @@
    70
   ],
   "seichewind": [
-   30
+   30,
+   60
   ],
   "seasmoke": [],
   "fallsice": []
  },
  "gefs10": {
-  "run": "2026121700",
+  "run": "2026121712",
   "cards": [
    {
     "id": "noreaster",
     "icon": "\ud83c\udf00",
     "title": "Nor'easter in the next 10 days?",
-    "value": "23%",
+    "value": "10%",
     "status": "watch",
-    "detail": "7 of 31 model runs show a strong storm off the Northeast coast around Dec 24. Strongest run: 983 mb (lower = stronger).",
-    "run": "GEFS Dec 17 00z",
+    "detail": "3 of 31 model runs show a strong storm off the Northeast coast around Dec 24. Strongest run: 989 mb (lower = stronger).",
+    "run": "GEFS Dec 17 12z",
     "url": "https://www.wpc.ncep.noaa.gov/",
-    "checked": "2026-12-17T15:31+00:00"
+    "checked": "2026-12-17T19:53+00:00"
    },
    {
     "id": "freeze",
@@ -285,10 +282,10 @@
     "title": "First freeze in Buffalo",
     "value": "Done",
     "status": "calm",
-    "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 15\u00b0F.",
-    "run": "GEFS Dec 17 00z",
+    "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 19\u00b0F.",
+    "run": "GEFS Dec 17 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-17T15:31+00:00"
+    "checked": "2026-12-17T19:53+00:00"
    },
    {
     "id": "arctic",
@@ -296,10 +293,10 @@
     "title": "Arctic air over Buffalo?",
     "value": "100%",
     "status": "alert",
-    "detail": "31 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up around Dec 19. Coldest run: 0\u00b0F up there.",
-    "run": "GEFS Dec 17 00z",
+    "detail": "31 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up around Dec 19. Coldest run: 2\u00b0F up there.",
+    "run": "GEFS Dec 17 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-17T15:31+00:00"
+    "checked": "2026-12-17T19:53+00:00"
    },
    {
     "id": "lakeeffect",
@@ -307,32 +304,32 @@
     "title": "Lake-effect snow setup?",
     "value": "100%",
     "status": "alert",
-    "detail": "31 of 31 model runs get cold enough over Lake Erie (48\u00b0F water) for lake-effect snow around Dec 17. 100% show lake-effect rain showers.",
-    "run": "GEFS Dec 17 00z",
+    "detail": "31 of 31 model runs get cold enough over Lake Erie (48\u00b0F water) for lake-effect snow around Dec 18. 100% show lake-effect rain showers.",
+    "run": "GEFS Dec 17 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-17T15:31+00:00"
+    "checked": "2026-12-17T19:53+00:00"
    },
    {
     "id": "seichewind",
     "icon": "\ud83d\udec1",
     "title": "Seiche / big-wave wind coming?",
-    "value": "52%",
+    "value": "61%",
     "status": "alert",
-    "detail": "16 of 31 model runs blow SW winds of 35+ mph down Lake Erie around Dec 25. Strongest run: 48 mph.",
-    "run": "GEFS Dec 17 00z",
+    "detail": "19 of 31 model runs blow SW winds of 35+ mph down Lake Erie around Dec 25. Strongest run: 50 mph.",
+    "run": "GEFS Dec 17 12z",
     "url": "https://tidesandcurrents.noaa.gov/waterlevels.html?id=9063020",
-    "checked": "2026-12-17T15:31+00:00"
+    "checked": "2026-12-17T19:53+00:00"
    },
    {
     "id": "seasmoke",
     "icon": "\ud83c\udf2b\ufe0f",
     "title": "Sea smoke (lake steam) mornings",
-    "value": "3%",
+    "value": "0%",
     "status": "calm",
-    "detail": "Needs Buffalo at 18\u00b0F or colder over 48\u00b0F water. 1 of 31 model runs get there around Dec 26.",
-    "run": "GEFS Dec 17 00z",
+    "detail": "Needs Buffalo at 18\u00b0F or colder over 48\u00b0F water. 0 of 31 model runs get there in the next 10 days.",
+    "run": "GEFS Dec 17 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-17T15:31+00:00"
+    "checked": "2026-12-17T19:53+00:00"
    },
    {
     "id": "fallsice",
@@ -341,9 +338,9 @@
     "value": "0%",
     "status": "calm",
     "detail": "0 of 31 model runs bring 3 straight nights at 10\u00b0F or colder in the next 10 days.",
-    "run": "GEFS Dec 17 00z",
+    "run": "GEFS Dec 17 12z",
     "url": "https://www.niagarafallsstatepark.com/",
-    "checked": "2026-12-17T15:31+00:00"
+    "checked": "2026-12-17T19:53+00:00"
    }
   ]
  },
