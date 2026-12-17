@@ -8,7 +8,7 @@
    "status": "calm",
    "detail": "Nothing for Western New York right now.",
    "url": "https://www.weather.gov/buf/",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:52+00:00"
   },
   "ao": {
    "id": "ao",
@@ -56,7 +56,7 @@
     ]
    },
    "url": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/daily_ao_index/ao.shtml",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:53+00:00"
   },
   "nao": {
    "id": "nao",
@@ -104,7 +104,7 @@
     ]
    },
    "url": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/daily_ao_index/ao.shtml",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:53+00:00"
   },
   "cpc610": {
    "id": "cpc610",
@@ -114,7 +114,7 @@
    "status": "alert",
    "detail": "Dec 22\u2013Dec 26: 70% chance of being warmer than normal.",
    "url": "https://www.cpc.ncep.noaa.gov/products/predictions/610day/",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:53+00:00"
   },
   "cpc814": {
    "id": "cpc814",
@@ -124,7 +124,7 @@
    "status": "calm",
    "detail": "Dec 24\u2013Dec 30: 50% chance of being warmer than normal.",
    "url": "https://www.cpc.ncep.noaa.gov/products/predictions/814day/",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:53+00:00"
   },
   "erie": {
    "id": "erie",
@@ -132,18 +132,18 @@
    "title": "Lake Erie water temperature",
    "value": "48\u00b0F",
    "status": "alert",
-   "detail": "Dec 15: 7\u00b0F warmer than normal (41\u00b0F). Record for the date: 47.0\u00b0F (2015). Warmer water = more fuel for lake-effect snow.",
+   "detail": "Dec 16: 7\u00b0F warmer than normal (41\u00b0F). Record for the date: 46.9\u00b0F (2015). Warmer water = more fuel for lake-effect snow.",
    "url": "https://coastwatch.glerl.noaa.gov/statistics/average-surface-water-temperature-glsea/",
-   "checked": "2026-12-16T22:21+00:00"
+   "checked": "2026-12-17T08:53+00:00"
   },
   "vortex": {
    "id": "vortex",
    "icon": "\ud83c\udf2a\ufe0f",
    "title": "Will the polar vortex break down?",
-   "value": "10%",
-   "status": "watch",
-   "detail": "In 3 of 31 runs of the American weather model, the spinning winds over the Arctic stop and reverse within 30 days, as early as Jan 9. That can send Arctic air south 1 to 3 weeks later. Yesterday: 19%.",
-   "run": "GEFS Dec 16 00z",
+   "value": "0%",
+   "status": "calm",
+   "detail": "In 0 of 31 runs of the American weather model, the spinning winds over the Arctic stop and reverse within 16 days. That can send Arctic air south 1 to 3 weeks later. Yesterday: 10%.",
+   "run": "GEFS Dec 17 00z",
    "series": {
     "days": [
      1,
@@ -161,54 +161,40 @@
      13,
      14,
      15,
-     16,
-     18,
-     20,
-     22,
-     24,
-     26,
-     28,
-     30
+     16
     ],
     "mean": [
-     48.7,
-     51.1,
-     50.4,
-     47.1,
+     51.9,
+     50.5,
+     46.9,
+     44.1,
+     43.4,
      45.0,
-     44.6,
-     45.4,
-     46.2,
-     41.6,
-     40.1,
-     38.9,
-     37.7,
-     37.2,
-     36.8,
-     36.3,
-     36.5,
-     35.1,
-     31.7,
-     30.2,
-     28.6,
-     27.9,
-     28.1,
-     24.6
+     47.4,
+     42.3,
+     41.1,
+     40.8,
+     40.6,
+     39.9,
+     38.4,
+     37.0,
+     37.3,
+     37.7
     ]
    },
    "url": "https://www.severe-weather.eu/polar-vortex-forecast/",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:52+00:00"
   },
   "noreaster": {
    "id": "noreaster",
    "icon": "\ud83c\udf00",
    "title": "Nor'easter in the next 10 days?",
-   "value": "84%",
-   "status": "alert",
-   "detail": "26 of 31 model runs show a strong storm off the Northeast coast around Dec 17. Strongest run: 976 mb (lower = stronger).",
-   "run": "GEFS Dec 16 12z",
+   "value": "23%",
+   "status": "watch",
+   "detail": "7 of 31 model runs show a strong storm off the Northeast coast around Dec 24. Strongest run: 983 mb (lower = stronger).",
+   "run": "GEFS Dec 17 00z",
    "url": "https://www.wpc.ncep.noaa.gov/",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:55+00:00"
   },
   "freeze": {
    "id": "freeze",
@@ -216,10 +202,10 @@
    "title": "First freeze in Buffalo",
    "value": "Done",
    "status": "calm",
-   "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 21\u00b0F.",
-   "run": "GEFS Dec 16 12z",
+   "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 15\u00b0F.",
+   "run": "GEFS Dec 17 00z",
    "url": "https://www.weather.gov/buf/",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:55+00:00"
   },
   "arctic": {
    "id": "arctic",
@@ -227,10 +213,10 @@
    "title": "Arctic air over Buffalo?",
    "value": "100%",
    "status": "alert",
-   "detail": "31 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up around Dec 19. Coldest run: 1\u00b0F up there.",
-   "run": "GEFS Dec 16 12z",
+   "detail": "31 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up around Dec 19. Coldest run: 0\u00b0F up there.",
+   "run": "GEFS Dec 17 00z",
    "url": "https://www.weather.gov/buf/",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:55+00:00"
   },
   "lakeeffect": {
    "id": "lakeeffect",
@@ -239,19 +225,19 @@
    "value": "100%",
    "status": "alert",
    "detail": "31 of 31 model runs get cold enough over Lake Erie (48\u00b0F water) for lake-effect snow around Dec 17. 100% show lake-effect rain showers.",
-   "run": "GEFS Dec 16 12z",
+   "run": "GEFS Dec 17 00z",
    "url": "https://www.weather.gov/buf/",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:55+00:00"
   },
   "seiche": {
    "id": "seiche",
    "icon": "\ud83d\udec1",
    "title": "Lake Erie seiche (sloshing) now",
-   "value": "+0.7 ft",
+   "value": "+0.2 ft",
    "status": "calm",
-   "detail": "Buffalo water level minus Toledo: +0.7 ft (Buffalo 2.5 ft above low water). 6+ ft difference = a big seiche.",
+   "detail": "Buffalo water level minus Toledo: +0.2 ft (Buffalo 2.7 ft above low water). 6+ ft difference = a big seiche.",
    "url": "https://tidesandcurrents.noaa.gov/waterlevels.html?id=9063020",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:55+00:00"
   },
   "waves": {
    "id": "waves",
@@ -261,7 +247,7 @@
    "status": "calm",
    "detail": "Eastern Lake Erie buoy: 0.0 ft waves. 8+ ft = big wave day.",
    "url": "https://www.ndbc.noaa.gov/station_page.php?station=45142",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:55+00:00"
   },
   "aurora": {
    "id": "aurora",
@@ -269,9 +255,9 @@
    "title": "Northern lights in the next 3 days?",
    "value": "Kp 3",
    "status": "calm",
-   "detail": "Highest forecast: Kp 2.7 around Dec 18. Kp 6+ = maybe visible from WNY, 7+ = good chance.",
+   "detail": "Highest forecast: Kp 3.3 around Dec 19. Kp 6+ = maybe visible from WNY, 7+ = good chance.",
    "url": "https://www.swpc.noaa.gov/products/aurora-30-minute-forecast",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:55+00:00"
   },
   "storms": {
    "id": "storms",
@@ -281,29 +267,29 @@
    "status": "calm",
    "detail": "No thunderstorms expected in the next 3 days.",
    "url": "https://www.spc.noaa.gov/products/outlook/",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:55+00:00"
   },
   "seichewind": {
    "id": "seichewind",
    "icon": "\ud83d\udec1",
    "title": "Seiche / big-wave wind coming?",
-   "value": "48%",
+   "value": "52%",
    "status": "alert",
-   "detail": "15 of 31 model runs blow SW winds of 35+ mph down Lake Erie around Dec 25. Strongest run: 45 mph.",
-   "run": "GEFS Dec 16 12z",
+   "detail": "16 of 31 model runs blow SW winds of 35+ mph down Lake Erie around Dec 25. Strongest run: 48 mph.",
+   "run": "GEFS Dec 17 00z",
    "url": "https://tidesandcurrents.noaa.gov/waterlevels.html?id=9063020",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:55+00:00"
   },
   "seasmoke": {
    "id": "seasmoke",
    "icon": "\ud83c\udf2b\ufe0f",
    "title": "Sea smoke (lake steam) mornings",
-   "value": "0%",
+   "value": "3%",
    "status": "calm",
-   "detail": "Needs Buffalo at 18\u00b0F or colder over 48\u00b0F water. 0 of 31 model runs get there in the next 10 days.",
-   "run": "GEFS Dec 16 12z",
+   "detail": "Needs Buffalo at 18\u00b0F or colder over 48\u00b0F water. 1 of 31 model runs get there around Dec 26.",
+   "run": "GEFS Dec 17 00z",
    "url": "https://www.weather.gov/buf/",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:55+00:00"
   },
   "fallsice": {
    "id": "fallsice",
@@ -312,9 +298,9 @@
    "value": "0%",
    "status": "calm",
    "detail": "0 of 31 model runs bring 3 straight nights at 10\u00b0F or colder in the next 10 days.",
-   "run": "GEFS Dec 16 12z",
+   "run": "GEFS Dec 17 00z",
    "url": "https://www.niagarafallsstatepark.com/",
-   "checked": "2026-12-17T02:38+00:00"
+   "checked": "2026-12-17T08:55+00:00"
   }
  },
  "recent": [
@@ -419,5 +405,5 @@
    "text": "\ud83e\udd76 Arctic blast heading for Buffalo. In 26 of 31 runs of the American weather model (84%), air about 5,000 feet up turns colder than 14\u00b0F (-10\u00b0C) over Buffalo around Nov 24. Air that cold up high usually means a real taste of winter at the ground, and often lake-effect snow."
   }
  ],
- "updated": "2026-12-17T02:38+00:00"
+ "updated": "2026-12-17T08:55+00:00"
 }
