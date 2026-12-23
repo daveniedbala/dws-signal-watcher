@@ -1,25 +1,25 @@
 {
  "ran": {
-  "vortex": "2026-12-22T22:43:06.778645+00:00",
-  "nws": "2026-12-22T22:43:06.844844+00:00",
-  "aonao": "2026-12-22T22:43:12.504487+00:00",
-  "cpc": "2026-12-22T22:43:13.237132+00:00",
-  "erie": "2026-12-22T17:57:30.885896+00:00",
-  "gefs10": "2026-12-22T22:43:13.468191+00:00",
-  "lakesky": "2026-12-22T17:58:15.600729+00:00"
+  "vortex": "2026-12-23T02:56:20.971451+00:00",
+  "nws": "2026-12-23T02:56:21.309460+00:00",
+  "aonao": "2026-12-23T02:56:24.076835+00:00",
+  "cpc": "2026-12-23T02:56:24.357529+00:00",
+  "erie": "2026-12-23T02:56:24.607753+00:00",
+  "gefs10": "2026-12-23T02:56:24.647412+00:00",
+  "lakesky": "2026-12-23T02:56:25.777180+00:00"
  },
  "nws_seen": [
-  "urn:oid:2.49.0.1.840.0.5deccb242b716ac3e8d36be606dcbd35959dc0f8.001.1",
-  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.001.1",
-  "urn:oid:2.49.0.1.840.0.c7a82ec992426186a8934eb12b107873df655b4f.001.2",
   "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1",
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
-  "urn:oid:2.49.0.1.840.0.d1893db58d3ed9cc5816c4ba13609a955ed67a6f.001.1",
+  "urn:oid:2.49.0.1.840.0.c7a82ec992426186a8934eb12b107873df655b4f.001.2",
   "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.002.1",
-  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
   "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.002.1",
+  "urn:oid:2.49.0.1.840.0.5deccb242b716ac3e8d36be606dcbd35959dc0f8.001.1",
+  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
+  "urn:oid:2.49.0.1.840.0.d1893db58d3ed9cc5816c4ba13609a955ed67a6f.001.1",
   "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1",
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2"
+  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.001.1",
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2",
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2"
  ],
  "ao_status": "watch",
  "nao_status": "calm",
@@ -181,7 +181,7 @@
   },
   {
    "run": "20261222",
-   "pct": 0,
+   "pct": 10,
    "pct16": 0
   }
  ],
@@ -199,9 +199,9 @@
    "id": "vortex",
    "icon": "\ud83c\udf2a\ufe0f",
    "title": "Will the polar vortex break down?",
-   "value": "0%",
-   "status": "calm",
-   "detail": "In 0 of 31 runs of the American weather model, the spinning winds over the Arctic stop and reverse within 16 days. That can send Arctic air south 1 to 3 weeks later. Yesterday: 32%.",
+   "value": "10%",
+   "status": "watch",
+   "detail": "In 3 of 31 runs of the American weather model, the spinning winds over the Arctic stop and reverse within 28 days, as early as Jan 15. That can send Arctic air south 1 to 3 weeks later. Yesterday: 32%.",
    "run": "GEFS Dec 22 00z",
    "series": {
     "days": [
@@ -220,7 +220,13 @@
      13,
      14,
      15,
-     16
+     16,
+     18,
+     20,
+     22,
+     24,
+     26,
+     28
     ],
     "mean": [
      43.8,
@@ -238,13 +244,19 @@
      41.0,
      40.3,
      38.7,
-     37.0
+     37.0,
+     34.9,
+     33.6,
+     30.5,
+     24.4,
+     20.4,
+     17.4
     ]
    },
    "url": "https://www.severe-weather.eu/polar-vortex-forecast/",
-   "checked": "2026-12-22T22:43+00:00"
+   "checked": "2026-12-23T02:56+00:00"
   },
-  "reach": 16
+  "reach": 28
  },
  "erie_alert_week": "2026-51",
  "erie_c": 7.52,
@@ -281,7 +293,7 @@
     "detail": "10 of 31 model runs show a strong storm off the Northeast coast around Dec 29. Strongest run: 974 mb (lower = stronger).",
     "run": "GEFS Dec 22 12z",
     "url": "https://www.wpc.ncep.noaa.gov/",
-    "checked": "2026-12-22T22:43+00:00"
+    "checked": "2026-12-23T02:56+00:00"
    },
    {
     "id": "freeze",
@@ -292,7 +304,7 @@
     "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 18\u00b0F.",
     "run": "GEFS Dec 22 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-22T22:43+00:00"
+    "checked": "2026-12-23T02:56+00:00"
    },
    {
     "id": "arctic",
@@ -303,7 +315,7 @@
     "detail": "30 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up around Dec 25. Coldest run: 4\u00b0F up there.",
     "run": "GEFS Dec 22 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-22T22:43+00:00"
+    "checked": "2026-12-23T02:56+00:00"
    },
    {
     "id": "lakeeffect",
@@ -314,7 +326,7 @@
     "detail": "31 of 31 model runs get cold enough over Lake Erie (46\u00b0F water) for lake-effect snow around Dec 25. 100% show lake-effect rain showers.",
     "run": "GEFS Dec 22 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-22T22:43+00:00"
+    "checked": "2026-12-23T02:56+00:00"
    },
    {
     "id": "seichewind",
@@ -325,7 +337,7 @@
     "detail": "28 of 31 model runs blow SW winds of 35+ mph down Lake Erie around Dec 25. Strongest run: 48 mph.",
     "run": "GEFS Dec 22 12z",
     "url": "https://tidesandcurrents.noaa.gov/waterlevels.html?id=9063020",
-    "checked": "2026-12-22T22:43+00:00"
+    "checked": "2026-12-23T02:56+00:00"
    },
    {
     "id": "seasmoke",
@@ -336,7 +348,7 @@
     "detail": "Needs Buffalo at 16\u00b0F or colder over 46\u00b0F water. 0 of 31 model runs get there in the next 10 days.",
     "run": "GEFS Dec 22 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-22T22:43+00:00"
+    "checked": "2026-12-23T02:56+00:00"
    },
    {
     "id": "fallsice",
@@ -347,7 +359,7 @@
     "detail": "0 of 31 model runs bring 3 straight nights at 10\u00b0F or colder in the next 10 days.",
     "run": "GEFS Dec 22 12z",
     "url": "https://www.niagarafallsstatepark.com/",
-    "checked": "2026-12-22T22:43+00:00"
+    "checked": "2026-12-23T02:56+00:00"
    }
   ]
  },
