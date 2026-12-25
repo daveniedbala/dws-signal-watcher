@@ -1,55 +1,58 @@
 {
  "ran": {
-  "vortex": "2026-12-25T14:58:04.419958+00:00",
-  "nws": "2026-12-25T14:58:04.652920+00:00",
-  "aonao": "2026-12-25T14:58:07.685229+00:00",
-  "cpc": "2026-12-25T14:58:08.240176+00:00",
+  "vortex": "2026-12-25T20:24:38.533171+00:00",
+  "nws": "2026-12-25T20:24:38.783742+00:00",
+  "aonao": "2026-12-25T20:24:44.896826+00:00",
+  "cpc": "2026-12-25T20:24:45.722453+00:00",
   "erie": "2026-12-25T14:58:08.479151+00:00",
-  "gefs10": "2026-12-25T14:58:08.585643+00:00",
-  "lakesky": "2026-12-25T14:58:09.756490+00:00"
+  "gefs10": "2026-12-25T20:26:39.925448+00:00",
+  "lakesky": "2026-12-25T20:26:41.513409+00:00"
  },
  "nws_seen": [
-  "urn:oid:2.49.0.1.840.0.5deccb242b716ac3e8d36be606dcbd35959dc0f8.001.1",
-  "urn:oid:2.49.0.1.840.0.e5e81fa214a18496af900a5e37dbb11ef26b4a88.001.1",
-  "urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.002.1",
-  "urn:oid:2.49.0.1.840.0.94c9b9a8a87bf23488b4e6b34238fb8918196086.001.1",
-  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.001.1",
-  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.002.1",
-  "urn:oid:2.49.0.1.840.0.f9649a5af936d9a43338cfe9196eeb7d7673fe45.001.1",
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
-  "urn:oid:2.49.0.1.840.0.c7a82ec992426186a8934eb12b107873df655b4f.001.2",
-  "urn:oid:2.49.0.1.840.0.b769dba00437e70cdc0520a749c388f66550c288.001.1",
-  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1",
-  "urn:oid:2.49.0.1.840.0.83753ec5556a81e0c497e2e548f079f45ad00fd9.002.1",
-  "urn:oid:2.49.0.1.840.0.a0a5c38003d45b87736b48627e1a545aef9a92a7.002.1",
-  "urn:oid:2.49.0.1.840.0.42469f78ed890b4229f80d8a47a6170b218d86c7.001.1",
-  "urn:oid:2.49.0.1.840.0.841b4f57aa7582753ab61159a6280629b5bc347e.001.1",
-  "urn:oid:2.49.0.1.840.0.baa65024f2c2073ff8bd10e63e18c9ff73eb2906.001.1",
-  "urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.001.1",
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2",
-  "urn:oid:2.49.0.1.840.0.a0a5c38003d45b87736b48627e1a545aef9a92a7.001.1",
-  "urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.002.1",
-  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
   "urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.001.1",
-  "urn:oid:2.49.0.1.840.0.f9649a5af936d9a43338cfe9196eeb7d7673fe45.002.1",
-  "urn:oid:2.49.0.1.840.0.c44c54241cf881a91d169ab1e1f0e5be64bf9788.001.1",
-  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1",
-  "urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.002.1",
-  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.002.1",
-  "urn:oid:2.49.0.1.840.0.d1893db58d3ed9cc5816c4ba13609a955ed67a6f.001.1",
-  "urn:oid:2.49.0.1.840.0.22cedf116b8c2749a3fe35d92f993f4688a07f77.001.1",
+  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
   "urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.001.1",
-  "urn:oid:2.49.0.1.840.0.83753ec5556a81e0c497e2e548f079f45ad00fd9.001.1"
+  "urn:oid:2.49.0.1.840.0.42469f78ed890b4229f80d8a47a6170b218d86c7.001.1",
+  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1",
+  "urn:oid:2.49.0.1.840.0.d1893db58d3ed9cc5816c4ba13609a955ed67a6f.001.1",
+  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.001.1",
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2",
+  "urn:oid:2.49.0.1.840.0.baa65024f2c2073ff8bd10e63e18c9ff73eb2906.001.1",
+  "urn:oid:2.49.0.1.840.0.b769dba00437e70cdc0520a749c388f66550c288.001.1",
+  "urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.001.1",
+  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.002.1",
+  "urn:oid:2.49.0.1.840.0.d563a2f8e18f8c9f73716196a5e3565523f3acf0.001.1",
+  "urn:oid:2.49.0.1.840.0.a0a5c38003d45b87736b48627e1a545aef9a92a7.002.1",
+  "urn:oid:2.49.0.1.840.0.5deccb242b716ac3e8d36be606dcbd35959dc0f8.001.1",
+  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1",
+  "urn:oid:2.49.0.1.840.0.a0a5c38003d45b87736b48627e1a545aef9a92a7.001.1",
+  "urn:oid:2.49.0.1.840.0.f9649a5af936d9a43338cfe9196eeb7d7673fe45.001.1",
+  "urn:oid:2.49.0.1.840.0.83753ec5556a81e0c497e2e548f079f45ad00fd9.002.1",
+  "urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.002.1",
+  "urn:oid:2.49.0.1.840.0.c44c54241cf881a91d169ab1e1f0e5be64bf9788.001.1",
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
+  "urn:oid:2.49.0.1.840.0.e5e81fa214a18496af900a5e37dbb11ef26b4a88.001.1",
+  "urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.002.1",
+  "urn:oid:2.49.0.1.840.0.22cedf116b8c2749a3fe35d92f993f4688a07f77.001.1",
+  "urn:oid:2.49.0.1.840.0.83753ec5556a81e0c497e2e548f079f45ad00fd9.001.1",
+  "urn:oid:2.49.0.1.840.0.f9649a5af936d9a43338cfe9196eeb7d7673fe45.002.1",
+  "urn:oid:2.49.0.1.840.0.841b4f57aa7582753ab61159a6280629b5bc347e.001.1",
+  "urn:oid:2.49.0.1.840.0.f57f02d34045217bd44f55ddb4ebf57acd27ed8d.001.1",
+  "urn:oid:2.49.0.1.840.0.d563a2f8e18f8c9f73716196a5e3565523f3acf0.002.1",
+  "urn:oid:2.49.0.1.840.0.94c9b9a8a87bf23488b4e6b34238fb8918196086.001.1",
+  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.002.1",
+  "urn:oid:2.49.0.1.840.0.c7a82ec992426186a8934eb12b107873df655b4f.001.2",
+  "urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.002.1"
  ],
  "ao_status": "alert",
  "nao_status": "calm",
  "cpc610": {
-  "issued": 1798070400000,
+  "issued": 1798156800000,
   "cat": "Above",
-  "prob": 40
+  "prob": 50
  },
  "cpc814": {
-  "issued": 1798070400000,
+  "issued": 1798156800000,
   "cat": "Above",
   "prob": 70
  },
@@ -262,7 +265,7 @@
     ]
    },
    "url": "https://www.severe-weather.eu/polar-vortex-forecast/",
-   "checked": "2026-12-25T14:58+00:00"
+   "checked": "2026-12-25T20:24+00:00"
   },
   "reach": 16
  },
@@ -290,18 +293,18 @@
   "fallsice": []
  },
  "gefs10": {
-  "run": "2026122500",
+  "run": "2026122512",
   "cards": [
    {
     "id": "noreaster",
     "icon": "\ud83c\udf00",
     "title": "Nor'easter in the next 10 days?",
-    "value": "35%",
+    "value": "74%",
     "status": "alert",
-    "detail": "11 of 31 model runs show a strong storm off the Northeast coast around Dec 29. Strongest run: 973 mb (lower = stronger).",
-    "run": "GEFS Dec 25 00z",
+    "detail": "23 of 31 model runs show a strong storm off the Northeast coast around Dec 29. Strongest run: 971 mb (lower = stronger).",
+    "run": "GEFS Dec 25 12z",
     "url": "https://www.wpc.ncep.noaa.gov/",
-    "checked": "2026-12-25T14:58+00:00"
+    "checked": "2026-12-25T20:26+00:00"
    },
    {
     "id": "freeze",
@@ -309,21 +312,21 @@
     "title": "First freeze in Buffalo",
     "value": "Done",
     "status": "calm",
-    "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 18\u00b0F.",
-    "run": "GEFS Dec 25 00z",
+    "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 19\u00b0F.",
+    "run": "GEFS Dec 25 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-25T14:58+00:00"
+    "checked": "2026-12-25T20:26+00:00"
    },
    {
     "id": "arctic",
     "icon": "\ud83e\udd76",
     "title": "Arctic air over Buffalo?",
-    "value": "97%",
+    "value": "84%",
     "status": "alert",
-    "detail": "30 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up around Dec 25. Coldest run: 3\u00b0F up there.",
-    "run": "GEFS Dec 25 00z",
+    "detail": "26 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up around Dec 26. Coldest run: 7\u00b0F up there.",
+    "run": "GEFS Dec 25 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-25T14:58+00:00"
+    "checked": "2026-12-25T20:26+00:00"
    },
    {
     "id": "lakeeffect",
@@ -331,21 +334,21 @@
     "title": "Lake-effect snow setup?",
     "value": "100%",
     "status": "alert",
-    "detail": "31 of 31 model runs get cold enough over Lake Erie (45\u00b0F water) for lake-effect snow around Dec 25. 100% show lake-effect rain showers.",
-    "run": "GEFS Dec 25 00z",
+    "detail": "31 of 31 model runs get cold enough over Lake Erie (46\u00b0F water) for lake-effect snow around Dec 26. 100% show lake-effect rain showers.",
+    "run": "GEFS Dec 25 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-25T14:58+00:00"
+    "checked": "2026-12-25T20:26+00:00"
    },
    {
     "id": "seichewind",
     "icon": "\ud83d\udec1",
     "title": "Seiche / big-wave wind coming?",
-    "value": "16%",
+    "value": "23%",
     "status": "watch",
-    "detail": "5 of 31 model runs blow SW winds of 35+ mph down Lake Erie around Dec 25. Strongest run: 39 mph.",
-    "run": "GEFS Dec 25 00z",
+    "detail": "7 of 31 model runs blow SW winds of 35+ mph down Lake Erie around Dec 26. Strongest run: 39 mph.",
+    "run": "GEFS Dec 25 12z",
     "url": "https://tidesandcurrents.noaa.gov/waterlevels.html?id=9063020",
-    "checked": "2026-12-25T14:58+00:00"
+    "checked": "2026-12-25T20:26+00:00"
    },
    {
     "id": "seasmoke",
@@ -353,10 +356,10 @@
     "title": "Sea smoke (lake steam) mornings",
     "value": "0%",
     "status": "calm",
-    "detail": "Needs Buffalo at 15\u00b0F or colder over 45\u00b0F water. 0 of 31 model runs get there in the next 10 days.",
-    "run": "GEFS Dec 25 00z",
+    "detail": "Needs Buffalo at 16\u00b0F or colder over 46\u00b0F water. 0 of 31 model runs get there in the next 10 days.",
+    "run": "GEFS Dec 25 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-25T14:58+00:00"
+    "checked": "2026-12-25T20:26+00:00"
    },
    {
     "id": "fallsice",
@@ -365,9 +368,9 @@
     "value": "0%",
     "status": "calm",
     "detail": "0 of 31 model runs bring 3 straight nights at 10\u00b0F or colder in the next 10 days.",
-    "run": "GEFS Dec 25 00z",
+    "run": "GEFS Dec 25 12z",
     "url": "https://www.niagarafallsstatepark.com/",
-    "checked": "2026-12-25T14:58+00:00"
+    "checked": "2026-12-25T20:26+00:00"
    }
   ]
  },
@@ -377,5 +380,5 @@
  "freeze_seen": {
   "2026": "2026-11-24"
  },
- "seiche_alerted": "2026-12-24"
+ "seiche_alerted": "2026-12-25"
 }
