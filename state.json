@@ -1,51 +1,51 @@
 {
  "ran": {
-  "vortex": "2026-12-31T22:26:09.504138+00:00",
-  "nws": "2026-12-31T22:26:09.801247+00:00",
-  "aonao": "2026-12-31T22:26:14.801435+00:00",
-  "cpc": "2026-12-31T22:26:15.544049+00:00",
-  "erie": "2026-12-31T16:54:40.623765+00:00",
-  "gefs10": "2026-12-31T22:27:55.253080+00:00",
-  "lakesky": "2026-12-31T16:54:42.881483+00:00"
+  "vortex": "2027-01-01T02:59:03.238408+00:00",
+  "nws": "2027-01-01T02:59:03.446023+00:00",
+  "aonao": "2027-01-01T02:59:07.347617+00:00",
+  "cpc": "2027-01-01T02:59:07.965198+00:00",
+  "erie": "2027-01-01T02:59:08.344393+00:00",
+  "gefs10": "2027-01-01T02:59:08.480595+00:00",
+  "lakesky": "2027-01-01T02:59:09.868199+00:00"
  },
  "nws_seen": [
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2",
-  "urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.001.1",
-  "urn:oid:2.49.0.1.840.0.d563a2f8e18f8c9f73716196a5e3565523f3acf0.002.1",
-  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1",
-  "urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.001.1",
-  "urn:oid:2.49.0.1.840.0.5deccb242b716ac3e8d36be606dcbd35959dc0f8.001.1",
-  "urn:oid:2.49.0.1.840.0.e5e81fa214a18496af900a5e37dbb11ef26b4a88.001.1",
-  "urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.002.1",
-  "urn:oid:2.49.0.1.840.0.a0a5c38003d45b87736b48627e1a545aef9a92a7.002.1",
-  "urn:oid:2.49.0.1.840.0.2bfd21b29967867f2b4c00dceb546e328b9d59ee.003.1",
-  "urn:oid:2.49.0.1.840.0.94c9b9a8a87bf23488b4e6b34238fb8918196086.001.1",
-  "urn:oid:2.49.0.1.840.0.c7a82ec992426186a8934eb12b107873df655b4f.001.2",
-  "urn:oid:2.49.0.1.840.0.83753ec5556a81e0c497e2e548f079f45ad00fd9.001.1",
-  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
-  "urn:oid:2.49.0.1.840.0.f57f02d34045217bd44f55ddb4ebf57acd27ed8d.001.1",
-  "urn:oid:2.49.0.1.840.0.43793b2bfadfecf4f4e344afe28a2355e8f95cd7.001.1",
-  "urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.002.1",
   "urn:oid:2.49.0.1.840.0.a0a5c38003d45b87736b48627e1a545aef9a92a7.001.1",
-  "urn:oid:2.49.0.1.840.0.f9649a5af936d9a43338cfe9196eeb7d7673fe45.002.1",
-  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.002.1",
-  "urn:oid:2.49.0.1.840.0.c44c54241cf881a91d169ab1e1f0e5be64bf9788.001.1",
-  "urn:oid:2.49.0.1.840.0.b769dba00437e70cdc0520a749c388f66550c288.001.1",
-  "urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.002.1",
-  "urn:oid:2.49.0.1.840.0.42469f78ed890b4229f80d8a47a6170b218d86c7.001.1",
-  "urn:oid:2.49.0.1.840.0.841b4f57aa7582753ab61159a6280629b5bc347e.001.1",
-  "urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.001.1",
-  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1",
-  "urn:oid:2.49.0.1.840.0.83753ec5556a81e0c497e2e548f079f45ad00fd9.002.1",
-  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
-  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.002.1",
-  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.001.1",
+  "urn:oid:2.49.0.1.840.0.2bfd21b29967867f2b4c00dceb546e328b9d59ee.003.1",
   "urn:oid:2.49.0.1.840.0.f9649a5af936d9a43338cfe9196eeb7d7673fe45.001.1",
-  "urn:oid:2.49.0.1.840.0.d563a2f8e18f8c9f73716196a5e3565523f3acf0.001.1",
+  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.002.1",
+  "urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.001.1",
+  "urn:oid:2.49.0.1.840.0.baa65024f2c2073ff8bd10e63e18c9ff73eb2906.001.1",
+  "urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.002.1",
+  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.001.1",
+  "urn:oid:2.49.0.1.840.0.e5e81fa214a18496af900a5e37dbb11ef26b4a88.001.1",
+  "urn:oid:2.49.0.1.840.0.d563a2f8e18f8c9f73716196a5e3565523f3acf0.002.1",
+  "urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.001.1",
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2",
+  "urn:oid:2.49.0.1.840.0.5deccb242b716ac3e8d36be606dcbd35959dc0f8.001.1",
+  "urn:oid:2.49.0.1.840.0.a0a5c38003d45b87736b48627e1a545aef9a92a7.002.1",
+  "urn:oid:2.49.0.1.840.0.83753ec5556a81e0c497e2e548f079f45ad00fd9.001.1",
+  "urn:oid:2.49.0.1.840.0.94c9b9a8a87bf23488b4e6b34238fb8918196086.001.1",
+  "urn:oid:2.49.0.1.840.0.b6031e2b80ac3d4bfccfbc01a986e9226ad4d9ac.001.1",
+  "urn:oid:2.49.0.1.840.0.c7a82ec992426186a8934eb12b107873df655b4f.001.2",
+  "urn:oid:2.49.0.1.840.0.f57f02d34045217bd44f55ddb4ebf57acd27ed8d.001.1",
+  "urn:oid:2.49.0.1.840.0.c597a563df85c2cd2c4858fecbb91d8488b83ba2.002.1",
+  "urn:oid:2.49.0.1.840.0.b1268ea251b6617a29c02e15c2280a7437dfbfdf.001.1",
+  "urn:oid:2.49.0.1.840.0.b769dba00437e70cdc0520a749c388f66550c288.001.1",
+  "urn:oid:2.49.0.1.840.0.42469f78ed890b4229f80d8a47a6170b218d86c7.001.1",
+  "urn:oid:2.49.0.1.840.0.83753ec5556a81e0c497e2e548f079f45ad00fd9.002.1",
+  "urn:oid:2.49.0.1.840.0.c44c54241cf881a91d169ab1e1f0e5be64bf9788.001.1",
+  "urn:oid:2.49.0.1.840.0.841b4f57aa7582753ab61159a6280629b5bc347e.001.1",
   "urn:oid:2.49.0.1.840.0.02e72072372f1e8a4b9560e7454fe7cb3f08c7c4.001.1",
-  "urn:oid:2.49.0.1.840.0.d1893db58d3ed9cc5816c4ba13609a955ed67a6f.001.1",
+  "urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
+  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.002.1",
+  "urn:oid:2.49.0.1.840.0.d563a2f8e18f8c9f73716196a5e3565523f3acf0.001.1",
+  "urn:oid:2.49.0.1.840.0.43793b2bfadfecf4f4e344afe28a2355e8f95cd7.001.1",
+  "urn:oid:2.49.0.1.840.0.3c16c9f747331f4910ab6018a22bc950a9101660.001.1",
   "urn:oid:2.49.0.1.840.0.22cedf116b8c2749a3fe35d92f993f4688a07f77.001.1",
-  "urn:oid:2.49.0.1.840.0.baa65024f2c2073ff8bd10e63e18c9ff73eb2906.001.1"
+  "urn:oid:2.49.0.1.840.0.39547d33964447d7d5b1784cab5c387530af680e.002.1",
+  "urn:oid:2.49.0.1.840.0.f9649a5af936d9a43338cfe9196eeb7d7673fe45.002.1",
+  "urn:oid:2.49.0.1.840.0.d1893db58d3ed9cc5816c4ba13609a955ed67a6f.001.1",
+  "urn:oid:2.49.0.1.840.0.f705a5f2c91b7c5a9edfd9330700fc762c149815.002.1"
  ],
  "ao_status": "watch",
  "nao_status": "calm",
@@ -207,7 +207,7 @@
   },
   {
    "run": "20261231",
-   "pct": 0,
+   "pct": 52,
    "pct16": 0
   }
  ],
@@ -225,9 +225,9 @@
    "id": "vortex",
    "icon": "\ud83c\udf2a\ufe0f",
    "title": "Will the polar vortex break down?",
-   "value": "0%",
-   "status": "calm",
-   "detail": "In 0 of 31 runs of the American weather model, the spinning winds over the Arctic stop and reverse within 16 days. That can send Arctic air south 1 to 3 weeks later. Yesterday: 0%.",
+   "value": "52%",
+   "status": "alert",
+   "detail": "In 16 of 31 runs of the American weather model, the spinning winds over the Arctic stop and reverse within 32 days, as early as Jan 20. That can send Arctic air south 1 to 3 weeks later. Yesterday: 0%.",
    "run": "GEFS Dec 31 00z",
    "series": {
     "days": [
@@ -246,7 +246,15 @@
      13,
      14,
      15,
-     16
+     16,
+     18,
+     20,
+     22,
+     24,
+     26,
+     28,
+     30,
+     32
     ],
     "mean": [
      29.0,
@@ -264,13 +272,21 @@
      27.8,
      27.5,
      26.8,
-     26.0
+     26.0,
+     22.9,
+     17.6,
+     12.0,
+     9.5,
+     8.6,
+     8.1,
+     8.0,
+     9.2
     ]
    },
    "url": "https://www.severe-weather.eu/polar-vortex-forecast/",
-   "checked": "2026-12-31T22:26+00:00"
+   "checked": "2027-01-01T02:59+00:00"
   },
-  "reach": 16
+  "reach": 32
  },
  "erie_alert_week": "2026-52",
  "erie_c": 6.17,
@@ -297,7 +313,7 @@
     "detail": "2 of 31 model runs show a strong storm off the Northeast coast around Jan 10. Strongest run: 985 mb (lower = stronger).",
     "run": "GEFS Dec 31 12z",
     "url": "https://www.wpc.ncep.noaa.gov/",
-    "checked": "2026-12-31T22:27+00:00"
+    "checked": "2027-01-01T02:59+00:00"
    },
    {
     "id": "freeze",
@@ -308,7 +324,7 @@
     "detail": "Buffalo first hit 32\u00b0F on Nov 24. Coldest run: 25\u00b0F.",
     "run": "GEFS Dec 31 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-31T22:27+00:00"
+    "checked": "2027-01-01T02:59+00:00"
    },
    {
     "id": "arctic",
@@ -319,7 +335,7 @@
     "detail": "0 of 31 model runs bring air colder than 14\u00b0F about 5,000 ft up in the next 10 days. Coldest run: 17\u00b0F up there.",
     "run": "GEFS Dec 31 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-31T22:27+00:00"
+    "checked": "2027-01-01T02:59+00:00"
    },
    {
     "id": "lakeeffect",
@@ -330,7 +346,7 @@
     "detail": "31 of 31 model runs get cold enough over Lake Erie (43\u00b0F water) for lake-effect snow around Jan 2. 100% show lake-effect rain showers.",
     "run": "GEFS Dec 31 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-31T22:27+00:00"
+    "checked": "2027-01-01T02:59+00:00"
    },
    {
     "id": "seichewind",
@@ -341,7 +357,7 @@
     "detail": "0 of 31 model runs blow SW winds of 35+ mph down Lake Erie in the next 10 days. Strongest run: 31 mph.",
     "run": "GEFS Dec 31 12z",
     "url": "https://tidesandcurrents.noaa.gov/waterlevels.html?id=9063020",
-    "checked": "2026-12-31T22:27+00:00"
+    "checked": "2027-01-01T02:59+00:00"
    },
    {
     "id": "seasmoke",
@@ -352,7 +368,7 @@
     "detail": "Needs Buffalo at 13\u00b0F or colder over 43\u00b0F water. 0 of 31 model runs get there in the next 10 days.",
     "run": "GEFS Dec 31 12z",
     "url": "https://www.weather.gov/buf/",
-    "checked": "2026-12-31T22:27+00:00"
+    "checked": "2027-01-01T02:59+00:00"
    },
    {
     "id": "fallsice",
@@ -363,7 +379,7 @@
     "detail": "0 of 31 model runs bring 3 straight nights at 10\u00b0F or colder in the next 10 days.",
     "run": "GEFS Dec 31 12z",
     "url": "https://www.niagarafallsstatepark.com/",
-    "checked": "2026-12-31T22:27+00:00"
+    "checked": "2027-01-01T02:59+00:00"
    }
   ]
  },
